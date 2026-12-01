@@ -69,10 +69,12 @@ public class AdminWindow extends JFrame {
 
         tabs = new JTabbedPane();
         tabs.setFont(UITheme.FONT_BOLD);
-        tabs.addTab("  Alumnos  ", crearPanelAlumnos());
-        tabs.addTab("  Docentes  ", crearPanelDocentes());
-        tabs.addTab("  Recarga de Hojas  ", crearPanelRecargas());
-        tabs.addTab("  Bitácora de Auditoría  ", crearPanelBitacora());
+       tabs.addTab("Gestión de Usuarios", new GestionUsuariosPanel());
+    tabs.addTab("Gestión de Alumnos", crearPanelAlumnos());
+    tabs.addTab("Gestión de Docentes", crearPanelDocentes());
+    tabs.addTab("Recarga de Hojas", crearPanelRecargas());
+    tabs.addTab("Bitácora de Triggers", crearPanelBitacora());
+        
 
         body.add(tabs, BorderLayout.CENTER);
         root.add(body, BorderLayout.CENTER);
