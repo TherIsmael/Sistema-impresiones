@@ -135,7 +135,7 @@ public class GestionAlumnosPanel extends JPanel {
             limpiarAlumno();
             cargarAlumnos();
         } catch (Exception ex) {
-            JOptionPane.showMessageDialog(this, "Error / Validación de Trigger: " + ex.getMessage(), "Error", JOptionPane.ERROR_MESSAGE);
+            JOptionPane.showMessageDialog(this, "Error / Validación de Trigger: " + ex.getMessage(), " Error ", JOptionPane.ERROR_MESSAGE);
         }
     }
 

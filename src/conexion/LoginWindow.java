@@ -28,7 +28,6 @@ public class LoginWindow extends JFrame {
         gbc.fill = GridBagConstraints.HORIZONTAL;
         gbc.weightx = 1.0;
 
-        // Encabezado del Login
         JLabel lblBadge = new JLabel("CENTRO DE CÓMPUTO E IMPRESIÓN", SwingConstants.CENTER);
         lblBadge.setFont(new Font("SansSerif", Font.BOLD, 11));
         lblBadge.setForeground(UITheme.PRIMARY);
@@ -79,7 +78,6 @@ public class LoginWindow extends JFrame {
         gbc.gridy = 6; gbc.insets = new Insets(0, 0, 14, 0);
         card.add(txtUsuario, gbc);
 
-        // Campo Contraseña con botón para mostrar/ocultar (FlatLaf)
         JLabel lblPass = new JLabel("Contraseña");
         lblPass.setFont(UITheme.FONT_BOLD);
         lblPass.setForeground(UITheme.TEXT_MAIN);
@@ -95,7 +93,6 @@ public class LoginWindow extends JFrame {
         gbc.gridy = 8; gbc.insets = new Insets(0, 0, 22, 0);
         card.add(txtPassword, gbc);
 
-        // Botón Ingresar
         JButton btnIngresar = new JButton("Ingresar al Sistema");
         UITheme.stylePrimaryButton(btnIngresar);
         btnIngresar.setPreferredSize(new Dimension(0, 42));
@@ -103,10 +100,10 @@ public class LoginWindow extends JFrame {
         gbc.gridy = 9; gbc.insets = new Insets(0, 0, 0, 0);
         card.add(btnIngresar, gbc);
 
-        // Cambiar etiqueta dinámicamente según el perfil seleccionado
+        //Cambiar etiqueta dinámicamente
         cbTipoUsuario.addActionListener(e -> actualizarEtiquetaPerfil());
 
-        // Permitir iniciar sesión con la tecla Enter
+        //Permitir iniciar sesión con la tecla Enter
         getRootPane().setDefaultButton(btnIngresar);
         btnIngresar.addActionListener(e -> autenticarUsuario());
 
@@ -126,7 +123,7 @@ public class LoginWindow extends JFrame {
             txtUsuario.putClientProperty("JTextField.placeholderText", "Ej. 24550264");
         } else if ("Docente".equals(seleccionado)) {
             lblIdentificador.setText("ID de Docente");
-            txtUsuario.putClientProperty("JTextField.placeholderText", "Ej. DOC-001");
+            txtUsuario.putClientProperty("JTextField.placeholderText", "Ej. nom.apellido");
         } else {
             lblIdentificador.setText("ID de Administrador");
             txtUsuario.putClientProperty("JTextField.placeholderText", "Ej. ADM-001");

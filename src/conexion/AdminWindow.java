@@ -69,11 +69,11 @@ public class AdminWindow extends JFrame {
 
         tabs = new JTabbedPane();
         tabs.setFont(UITheme.FONT_BOLD);
-       tabs.addTab("Gestión de Usuarios", new GestionUsuariosPanel());
-    tabs.addTab("Gestión de Alumnos", crearPanelAlumnos());
-    tabs.addTab("Gestión de Docentes", crearPanelDocentes());
-    tabs.addTab("Recarga de Hojas", crearPanelRecargas());
-    tabs.addTab("Bitácora de Triggers", crearPanelBitacora());
+        tabs.addTab("Gestión de Usuarios", new GestionUsuariosPanel());
+        tabs.addTab("Gestión de Alumnos", crearPanelAlumnos());
+        tabs.addTab("Gestión de Docentes", crearPanelDocentes());
+        tabs.addTab("Recarga de Hojas", crearPanelRecargas());
+        tabs.addTab("Bitácora de Triggers", crearPanelBitacora());
         
 
         body.add(tabs, BorderLayout.CENTER);
@@ -403,7 +403,7 @@ public class AdminWindow extends JFrame {
         String noControl = modelAlumnos.getValueAt(modelRow, 0).toString();
         cbTipoDestino.setSelectedItem("Alumno");
         txtRecargaUsuario.setText(noControl);
-        tabs.setSelectedIndex(2);
+        tabs.setSelectedIndex(3);
         txtRecargaHojas.requestFocus();
     }
 
@@ -417,7 +417,7 @@ public class AdminWindow extends JFrame {
         String idDocente = modelDocentes.getValueAt(modelRow, 0).toString();
         cbTipoDestino.setSelectedItem("Docente");
         txtRecargaUsuario.setText(idDocente);
-        tabs.setSelectedIndex(2);
+        tabs.setSelectedIndex(3);
         txtRecargaHojas.requestFocus();
     }
 
